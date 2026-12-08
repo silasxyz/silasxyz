@@ -37,5 +37,12 @@
     alt="Profile views"
   />
 </div>
+
+</td>
+<td width="100%" valign="top">
+
 [![silasxyz's GitHub stats](https://gitshine.com/card/silasxyz?theme=transparent&layout=wrapped)](https://gitshine.com/stats/silasxyz)
+
+</td>
+
 </div>
