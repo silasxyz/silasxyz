@@ -39,10 +39,10 @@
 </div>
 
 </td>
-<td>
+
   <div align="center">
-[![silasxyz's GitHub stats](https://gitshine.com/card/silasxyz?theme=transparent&layout=wrapped)](https://gitshine.com/stats/silasxyz)
+    [![silasxyz's GitHub stats](https://gitshine.com/card/silasxyz?theme=transparent&layout=wrapped)](https://gitshine.com/stats/silasxyz)
   </div>
-</td>
+
 
 </div>
