@@ -39,7 +39,7 @@
 </div>
 
 </td>
-<td width="45%" valign="middle">
+<td width="45%" align="middle">
 
 [![silasxyz's GitHub stats](https://gitshine.com/card/silasxyz?theme=transparent&layout=wrapped)](https://gitshine.com/stats/silasxyz)
 
