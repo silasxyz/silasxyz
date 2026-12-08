@@ -12,7 +12,7 @@
 </td>
 <td width="45%" valign="top">
 
-[![silasxyz's GitHub stats](https://gitshine.com/card/silasxyz?theme=transparent)](https://gitshine.com/stats/silasxyz)
+[![silasxyz's GitHub stats](https://gitshine.com/card/silasxyz?theme=transparent&layout=compact)](https://gitshine.com/stats/silasxyz)
 
 </td>
 </tr>
